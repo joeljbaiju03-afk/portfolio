@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://joel-joseph-baiju.vercel.app/sitemap.xml
